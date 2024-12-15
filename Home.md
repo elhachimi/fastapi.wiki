@@ -14,4 +14,5 @@ Welcome to the fastapi wiki!
 ## Project organization:
 
 ## Questions:
-
+`uv add fastapi[standard]` why specify [standard] while adding a package?
+how to config API port?
